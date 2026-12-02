@@ -1,0 +1,12 @@
+rich>=13.0.0
+requests>=2.31.0
+pypresence>=4.5.0
+Pillow>=10.0.0
+numpy>=1.24.0
+curl-cffi>=0.7.0
+beautifulsoup4>=4.12.0
+arabic-reshaper>=3.0.0
+python-bidi>=0.6.0
+pycryptodome>=3.18.0
+flask
+flask-cors
