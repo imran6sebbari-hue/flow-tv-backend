@@ -1,14 +1,14 @@
-# fly.toml app configuration file generated for flow-tv-backend on 2026-12-04T16:21:16Z
+# fly.toml app configuration file generated for flow-tv-backend-6-weww on 2026-12-04T17:57:29Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'flow-tv-backend'
+app = 'flow-tv-backend-6-weww'
 primary_region = 'iad'
 
 [build]
 [http_service]
-  internal_port = 5000
+  internal_port = 8080
   force_https = true
   auto_stop_machines = 'stop'
   auto_start_machines = true
